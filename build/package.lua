@@ -5,9 +5,9 @@ return [[
     "name": "windui",
     "version": "1.6.56",
     "main": "./dist/main.lua",
-    "repository": "https://github.com/Footagesus/WindUI",
+    "repository": "https://github.com/hakutakaid/WindUI",
     "discord": "https://discord.gg/ftgs-development-hub-1300692552005189632",
-    "author": "Footagesus",
+    "author": "hakutakaid",
     "description": "Roblox UI Library for scripts",
     "license": "MIT",
     "scripts": {

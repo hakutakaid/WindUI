@@ -9,8 +9,8 @@
     This script is NOT intended to be modified.
     To view the source code, see the `src/` folder on the official GitHub repository.
     
-    Author: Footagesus (Footages, .ftgs, oftgs)
-    Github: https://github.com/Footagesus/WindUI
+    Author: hakutakaid (Footages, .ftgs, oftgs)
+    Github: https://github.com/hakutakaid/WindUI
     Discord: https://discord.gg/ftgs-development-hub-1300692552005189632
     License: MIT
 ]]
@@ -44,7 +44,7 @@ local f=game:GetService"TweenService"
 local g=game:GetService"LocalizationService"
 local h=game:GetService"HttpService"
 
-local i="https://raw.githubusercontent.com/Footagesus/Icons/main/Main-v2.lua"
+local i="https://raw.githubusercontent.com/hakutakaid/Icons/main/Main-v2.lua"
 
 local j=loadstring(
 game.HttpGetAsync and game:HttpGetAsync(i)
@@ -1455,9 +1455,9 @@ return[[
     "name": "windui",
     "version": "1.6.56",
     "main": "./dist/main.lua",
-    "repository": "https://github.com/Footagesus/WindUI",
+    "repository": "https://github.com/hakutakaid/WindUI",
     "discord": "https://discord.gg/ftgs-development-hub-1300692552005189632",
-    "author": "Footagesus",
+    "author": "hakutakaid",
     "description": "Roblox UI Library for scripts",
     "license": "MIT",
     "scripts": {

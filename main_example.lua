@@ -15,7 +15,7 @@ do
     if ok then
         WindUI = result
     else 
-        WindUI = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
+        WindUI = loadstring(game:HttpGet("https://github.com/hakutakaid/WindUI/releases/latest/download/main.lua"))()
     end
 end
 
@@ -23,7 +23,7 @@ end
 -- */  Window  /* --
 local Window = WindUI:CreateWindow({
     Title = ".ftgs hub  |  WindUI Example",
-    Author = "by .ftgs • Footagesus",
+    Author = "by .ftgs • hakutakaid",
     Folder = "ftgshub",
     NewElements = true,
     --Size = UDim2.fromOffset(700,700),
@@ -244,7 +244,7 @@ do
     
     AboutSection:Section({
         Title = [[WindUI is a stylish, open-source UI (User Interface) library specifically designed for Roblox Script Hubs.
-Developed by Footagesus (.ftgs, Footages).
+Developed by hakutakaid (.ftgs, Footages).
 It aims to provide developers with a modern, customizable, and easy-to-use toolkit for creating visually appealing interfaces within Roblox.
 The project is primarily written in Lua (Luau), the scripting language used in Roblox.]],
         TextSize = 18,

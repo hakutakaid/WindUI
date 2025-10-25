@@ -5,7 +5,7 @@ local TweenService = game:GetService("TweenService")
 local LocalizationService = game:GetService("LocalizationService")
 local HttpService = game:GetService("HttpService")
 
-local IconsURL = "https://raw.githubusercontent.com/Footagesus/Icons/main/Main-v2.lua"
+local IconsURL = "https://raw.githubusercontent.com/hakutakaid/Icons/main/Main-v2.lua"
 
 local Icons = loadstring(
     game.HttpGetAsync and game:HttpGetAsync(IconsURL)
